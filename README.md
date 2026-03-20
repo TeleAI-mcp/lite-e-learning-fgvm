@@ -1,2 +1,3 @@
-# lite-e-learning-fgvm
-Automated issue comment bot repository
+# Lite E Learning Fgvm
+
+Automated issue comment bot repository.
